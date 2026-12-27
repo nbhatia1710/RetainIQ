@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "name": "retainiq-browser-checks",
+  "version": "1.0.0",
+  "scripts": {"screenshots": "node scripts/browser_smoke.cjs"},
+  "devDependencies": {"playwright": "1.62.1"}
+}
